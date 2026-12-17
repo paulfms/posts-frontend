@@ -21,7 +21,7 @@ A sample social feed lets readers comment on posts, applaud a comment, and delet
 | [`src/App.tsx`](./src/App.tsx) | Supplies the sample posts rendered by the React and TypeScript interface. |
 | [`src/components`](./src/components) | Post components own their comments, while each comment keeps its applause count in React state. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-react-posts-frontend/blob/4972e21444247e57f76aa60d9149742fe70d2175/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/react-posts-frontend/blob/4972e21444247e57f76aa60d9149742fe70d2175/README.md)
 
 ## How to test locally
 

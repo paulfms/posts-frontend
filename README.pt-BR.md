@@ -21,7 +21,7 @@ Feed de exemplo que permite comentar publicações, aplaudir um comentário e ex
 | [`src/App.tsx`](./src/App.tsx) | Fornece as publicações de exemplo renderizadas pela interface em React e TypeScript. |
 | [`src/components`](./src/components) | Cada publicação mantém seus comentários, e cada comentário controla sua contagem de aplausos no estado do React. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-react-posts-frontend/blob/4972e21444247e57f76aa60d9149742fe70d2175/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/react-posts-frontend/blob/4972e21444247e57f76aa60d9149742fe70d2175/README.md)
 
 ## Como testar localmente
 
