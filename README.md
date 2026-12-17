@@ -1,37 +1,35 @@
+# Ignite Feed
 
-![Captura de tela 16 09 2024 às 11 28 09 AM](https://github.com/user-attachments/assets/cc6f28bc-3809-4c0f-8418-45fe31d0ba02)
+**English** · [Português](./README.pt-BR.md)
 
+## About
 
-<h1 align="center"> Posts 📄 </h1>
-<p align="center"> Criado no dia 16/09/2024 </p>
+A sample social feed lets readers comment on posts, applaud a comment, and delete it. Refreshing restores the original feed.
 
-## ☀️ Sobre
-O Projeto Posts do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos de React, Javascript e Typescript aprendidos em aulas de forma prática.
+## Screenshots across devices
 
-Nesse projeto foi desenvolvido o front-end aplicando funcionalidades de Criar um novo Comentário no post, informa o tempo da postagem comparando com a data atual, Aplaudir e Deletar o comentário.
-O projeto segue os conceitos de Components, useState, Closures, Key e CSS Modules.
+![Ignite Feed · Desktop](./docs/screenshots/desktop.jpg)
 
-## 🔔 Ferramentas e Pacotes instalados
-Nesse projeto foi utilizado para a construção do frontend e o server com os seguintes pacotes instalados:
+| Tablet | Mobile |
+| --- | --- |
+| ![Ignite Feed · Tablet](./docs/screenshots/tablet.jpg) | ![Ignite Feed · Mobile](./docs/screenshots/mobile.jpg) |
 
-- date-fns
-- phosphor-react
-- react-dom
-- eslint
-- vite
-- typescript
+## Technologies and structure
 
-## 🌩️ Como startar a aplicação?
-Precisará ter o nodejs instalado na versão LTS, o git e um editor de código que recomendo o Visual Studio Code (VScode).
+| Location | Responsibility |
+| --- | --- |
+| [`src/App.tsx`](./src/App.tsx) | Supplies the sample posts rendered by the React and TypeScript interface. |
+| [`src/components`](./src/components) | Post components own their comments, while each comment keeps its applause count in React state. |
 
-📢 OBS: É importante que o git esteja configurado na máquina local antes de ser clonado via SSH.
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-react-posts-frontend/blob/4972e21444247e57f76aa60d9149742fe70d2175/README.md)
 
-1. No terminal faça o clone do projeto na pasta desejada com o comando: `git clone git@github.com:paulfms/projeto-react-posts-frontend.git`
-2. Após isso abra o projeto no VSCode
-3. Para iniciar o projeto no VScode digite o comando no terminal `npm run dev`
+## How to test locally
 
-## 🎉 Reconhecimento
+Use Node.js 22 and npm. Open the local address printed by Vite.
 
-Rocketseat e Sirius,
+```sh
+npm ci
+npm run dev
+```
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor do aprendizado no desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Diego Fernandes </b> por esse módulo em React com conteúdos ricos em conceitos e didática fantástica.
+Add a comment to the first post, applaud it twice, then delete it.
